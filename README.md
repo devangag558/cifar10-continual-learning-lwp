@@ -1,7 +1,7 @@
 # Continual Learning on CIFAR-10 using LwP Classifiers
 
 This project implements a **continual / lifelong learning framework** on the **CIFAR-10 dataset** using the **Learning with Prototypes (LwP) classifier**.  
-It was developed as part of **CS771: Introduction to Machine Learning (IIT Kanpur, Autumn 2024)**.
+It was developed as part of **CS771: Introduction to Machine Learning (IIT Kanpur)**.
 
 ---
 
